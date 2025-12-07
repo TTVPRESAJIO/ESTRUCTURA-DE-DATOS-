@@ -1,0 +1,14 @@
+C:\Users\HP\Downloads\estructura de datos\pruebas\bin\Debug\net8.0\pruebas.exe
+C:\Users\HP\Downloads\estructura de datos\pruebas\bin\Debug\net8.0\pruebas.deps.json
+C:\Users\HP\Downloads\estructura de datos\pruebas\bin\Debug\net8.0\pruebas.runtimeconfig.json
+C:\Users\HP\Downloads\estructura de datos\pruebas\bin\Debug\net8.0\pruebas.dll
+C:\Users\HP\Downloads\estructura de datos\pruebas\bin\Debug\net8.0\pruebas.pdb
+C:\Users\HP\Downloads\estructura de datos\pruebas\obj\Debug\net8.0\pruebas.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\HP\Downloads\estructura de datos\pruebas\obj\Debug\net8.0\pruebas.AssemblyInfoInputs.cache
+C:\Users\HP\Downloads\estructura de datos\pruebas\obj\Debug\net8.0\pruebas.AssemblyInfo.cs
+C:\Users\HP\Downloads\estructura de datos\pruebas\obj\Debug\net8.0\pruebas.csproj.CoreCompileInputs.cache
+C:\Users\HP\Downloads\estructura de datos\pruebas\obj\Debug\net8.0\pruebas.dll
+C:\Users\HP\Downloads\estructura de datos\pruebas\obj\Debug\net8.0\refint\pruebas.dll
+C:\Users\HP\Downloads\estructura de datos\pruebas\obj\Debug\net8.0\pruebas.pdb
+C:\Users\HP\Downloads\estructura de datos\pruebas\obj\Debug\net8.0\pruebas.genruntimeconfig.cache
+C:\Users\HP\Downloads\estructura de datos\pruebas\obj\Debug\net8.0\ref\pruebas.dll
