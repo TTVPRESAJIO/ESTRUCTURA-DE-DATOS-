@@ -1,0 +1,15 @@
+C:\ESTRUCTURA DE DATOS TAREAS\ESTRUCTURA-DE-DATOS-\semana 5\programa 5\bin\Debug\net10.0\programa 5.exe
+C:\ESTRUCTURA DE DATOS TAREAS\ESTRUCTURA-DE-DATOS-\semana 5\programa 5\bin\Debug\net10.0\programa 5.deps.json
+C:\ESTRUCTURA DE DATOS TAREAS\ESTRUCTURA-DE-DATOS-\semana 5\programa 5\bin\Debug\net10.0\programa 5.runtimeconfig.json
+C:\ESTRUCTURA DE DATOS TAREAS\ESTRUCTURA-DE-DATOS-\semana 5\programa 5\bin\Debug\net10.0\programa 5.dll
+C:\ESTRUCTURA DE DATOS TAREAS\ESTRUCTURA-DE-DATOS-\semana 5\programa 5\bin\Debug\net10.0\programa 5.pdb
+C:\ESTRUCTURA DE DATOS TAREAS\ESTRUCTURA-DE-DATOS-\semana 5\programa 5\obj\Debug\net10.0\programa 5.GeneratedMSBuildEditorConfig.editorconfig
+C:\ESTRUCTURA DE DATOS TAREAS\ESTRUCTURA-DE-DATOS-\semana 5\programa 5\obj\Debug\net10.0\programa 5.AssemblyInfoInputs.cache
+C:\ESTRUCTURA DE DATOS TAREAS\ESTRUCTURA-DE-DATOS-\semana 5\programa 5\obj\Debug\net10.0\programa 5.AssemblyInfo.cs
+C:\ESTRUCTURA DE DATOS TAREAS\ESTRUCTURA-DE-DATOS-\semana 5\programa 5\obj\Debug\net10.0\programa 5.csproj.CoreCompileInputs.cache
+C:\ESTRUCTURA DE DATOS TAREAS\ESTRUCTURA-DE-DATOS-\semana 5\programa 5\obj\Debug\net10.0\programa 5.sourcelink.json
+C:\ESTRUCTURA DE DATOS TAREAS\ESTRUCTURA-DE-DATOS-\semana 5\programa 5\obj\Debug\net10.0\programa 5.dll
+C:\ESTRUCTURA DE DATOS TAREAS\ESTRUCTURA-DE-DATOS-\semana 5\programa 5\obj\Debug\net10.0\refint\programa 5.dll
+C:\ESTRUCTURA DE DATOS TAREAS\ESTRUCTURA-DE-DATOS-\semana 5\programa 5\obj\Debug\net10.0\programa 5.pdb
+C:\ESTRUCTURA DE DATOS TAREAS\ESTRUCTURA-DE-DATOS-\semana 5\programa 5\obj\Debug\net10.0\programa 5.genruntimeconfig.cache
+C:\ESTRUCTURA DE DATOS TAREAS\ESTRUCTURA-DE-DATOS-\semana 5\programa 5\obj\Debug\net10.0\ref\programa 5.dll
